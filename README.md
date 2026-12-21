@@ -30,11 +30,31 @@ Both screenshots show a live Linux session. The header says **OS-visible RAM** b
 
 ## Installation
 
-**Linux** is the only supported platform in `0.0.1`, with Python 3.11 or newer. The GUI is a native Qt desktop app and requires the `[gui]` extra. The CLI uses only the Python standard library. No root access is required. Windows and macOS collectors are not implemented.
+**Linux** is the only supported platform in `0.0.1` (Python 3.11 or newer). The board
+is a native Qt desktop app, so the GUI needs the `[gui]` extra; the command line uses
+only Python's standard library. No root/admin rights are required. Windows and macOS are
+not implemented yet. `ramform` is **not published on PyPI**, so you install it from this
+repository. Follow the three steps below — no programming experience needed.
 
-Run these commands from the root of a cloned or downloaded ramform repository. The commands install from source; they do not require a PyPI release.
+### Step 1 — Install the tools (once)
 
-**pip** (use `-e '.[gui]'` instead of `'.[gui]'` for an editable install):
+Open a terminal (press the Super key, type **Terminal**, press Enter) and paste:
+
+```sh
+sudo apt update
+sudo apt install -y git python3 python3-venv python3-pip
+```
+
+On other Linux, install `git` and Python 3.11+ with your package manager.
+
+### Step 2 — Download the project
+
+```sh
+git clone https://github.com/SyntaxSouq/Ramform.git
+cd Ramform
+```
+
+### Step 3 — Install and open the board
 
 ```sh
 python3 -m venv .venv
@@ -43,7 +63,14 @@ python -m pip install '.[gui]'
 ramform gui
 ```
 
-**uv** (editable environment for development):
+The RAM board window opens. To update later, run `git pull` in this folder and repeat
+Step 3. To leave this environment in a terminal, run `deactivate`.
+
+### Optional / advanced
+
+- **CLI only (no Qt):** install `.` instead of `'.[gui]'` in Step 3, then run
+  `ramform snapshot`, `ramform watch` or `ramform json`.
+- **uv (editable, for development):**
 
 ```sh
 uv venv
@@ -51,7 +78,7 @@ uv pip install -e '.[gui,dev]'
 .venv/bin/ramform gui
 ```
 
-For CLI-only use, install `.` instead of `'.[gui]'` in the pip example.
+- **Save a PNG with no desktop** (e.g. over SSH): `QT_QPA_PLATFORM=offscreen ramform gui --save board.png`.
 
 ## How to use
 
