@@ -6,6 +6,12 @@
 
 A system monitor can make Linux look out of memory just because the kernel is using spare RAM as cache. ramform shows what is using RAM, what the kernel can reclaim, and how much is completely free. The live board and its legend describe the same measurements, so you can see the big picture or inspect an individual region without switching tools.
 
+## Demo
+
+The board primes per-app PSS over the first seconds, so regions sharpen from upper bounds into measured shares while the cache hatch shimmers:
+
+![Animated demo of the ramform live RAM board filling in on a Linux desktop](assets/demo.gif)
+
 ## Screenshots
 
 ![ramform Simple mode in the dark theme, with a proportional RAM map and an interactive legend](assets/screenshot-simple.png)
@@ -78,6 +84,7 @@ PSS divides shared pages among the processes that map them. If PSS cannot be rea
 python -m pip install -e '.[gui,dev]'
 QT_QPA_PLATFORM=offscreen python -m pytest -v
 python tools/checklist.py --show
+QT_QPA_PLATFORM=offscreen python tools/make_demo.py --out assets/demo.gif  # needs ffmpeg
 ```
 
 See [QA.md](QA.md) for the release verification and bug reproductions. ramform is developed by [SyntaxSouq](https://github.com/SyntaxSouq) under the [MIT License](LICENSE).
