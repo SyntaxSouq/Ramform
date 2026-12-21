@@ -1,0 +1,5 @@
+include LICENSE README.md SPEC.md QA.md
+include assets/logo.svg assets/logo.png
+include assets/screenshot-simple.png assets/screenshot-technical.png
+recursive-include tests *.py *.txt
+recursive-include tools *.py

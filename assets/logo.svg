@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">ramform</title>
+  <desc id="desc">A DIMM with solid and striped memory cells, an empty socket, and a notched row of gold contacts.</desc>
+  <defs>
+    <linearGradient id="tile" x1="80" y1="24" x2="432" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#323f67"/>
+      <stop offset="1" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="dimm" x1="0" y1="144" x2="0" y2="366" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#263450"/>
+      <stop offset="1" stop-color="#171c26"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#tile)"/>
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#a9b8ff" stroke-opacity=".26" stroke-width="4"/>
+
+  <!-- The gap at the center of the contact edge is the DIMM key. -->
+  <path d="M108 159H404Q424 159 424 179V219L410 229V247L424 257V345Q424 365 404 365H279L266 349H246L233 365H108Q88 365 88 345V257L102 247V229L88 219V179Q88 159 108 159Z" fill="#10131a"/>
+  <path d="M108 140H404Q424 140 424 160V200L410 210V228L424 238V326Q424 346 404 346H279L266 330H246L233 346H108Q88 346 88 326V238L102 228V210L88 200V160Q88 140 108 140Z" fill="url(#dimm)" stroke="#a9b8ff" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Memory-map regions: continuous runs, hatching, and a recessed free socket. -->
+  <rect x="118" y="172" width="178" height="60" rx="11" fill="#71d7a2"/>
+  <rect x="308" y="172" width="86" height="60" rx="11" fill="#a9b8ff"/>
+  <rect x="118" y="248" width="96" height="58" rx="11" fill="#24585a"/>
+  <path d="M126 277L147 256M132 298L174 256M159 298L201 256M186 298L206 278" fill="none" stroke="#71d7a2" stroke-width="7" stroke-linecap="round"/>
+  <rect x="226" y="248" width="98" height="58" rx="11" fill="#a9b8ff"/>
+  <rect x="339" y="251" width="52" height="52" rx="9" fill="#10151f" stroke="#647494" stroke-width="6"/>
+
+  <path d="M121 332v24m30-24v24m30-24v24m30-24v24m90-24v24m30-24v24m30-24v24m30-24v24" fill="none" stroke="#d6b052" stroke-width="12" stroke-linecap="round"/>
+</svg>
