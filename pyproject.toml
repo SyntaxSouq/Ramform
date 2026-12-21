@@ -20,8 +20,8 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/SyntaxSouq/ramform"
-Issues = "https://github.com/SyntaxSouq/ramform/issues"
+Repository = "https://github.com/SyntaxSouq/Ramform"
+Issues = "https://github.com/SyntaxSouq/Ramform/issues"
 
 [project.optional-dependencies]
 gui = ["PySide6>=6.6"]

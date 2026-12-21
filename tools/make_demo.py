@@ -79,8 +79,8 @@ def main(argv: list[str] | None = None) -> int:
         print("ramform: ffmpeg is required to build the demo GIF.", file=sys.stderr)
         return 2
 
-    from PySide6.QtTest import QTest
     from PySide6.QtWidgets import QApplication
+    from PySide6.QtTest import QTest
 
     from ramform.platforms import current_source
     from ramform.ui.main_window import MainWindow
